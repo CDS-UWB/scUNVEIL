@@ -1,4 +1,7 @@
-<p align="center"> <img src="https://raw.githubusercontent.com/thonzyk/scunveil/main/assets/scunveil-title.png" alt="scUNVEIL" height="120"> </p>
+<p align="center"> 
+    <img src="https://raw.githubusercontent.com/CDS-UWB/scUNVEIL/tree/main/assets/scunveil-title.png" alt="scUNVEIL" height="120"> 
+    <img src="https://raw.githubusercontent.com/CDS-UWB/scUNVEIL/tree/main/assets/elixir_logo.svg" alt="scUNVEIL" height="120">
+</p>
 
 [![PyPI version](https://img.shields.io/pypi/v/scunveil)](https://pypi.org/project/scunveil/)
 [![Python versions](https://img.shields.io/pypi/pyversions/scunveil)](https://pypi.org/project/scunveil/)
